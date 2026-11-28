@@ -1,0 +1,12 @@
+services:
+  financas:
+    build: .
+    container_name: financas
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    volumes:
+      - financas-data:/data
+
+volumes:
+  financas-data:
